@@ -35,7 +35,7 @@
     "@biomejs/biome": "^1.9.0",
     "@tailwindcss/vite": "^4.0.0-beta.7",
     "@tanstack/router-devtools": "^1.90.0",
-    "@tanstack/router-plugin": "^1.90.0",
+    "@tanstack/router-plugin": "^1.167.28",
     "@testing-library/jest-dom": "^6.6.0",
     "@testing-library/react": "^16.1.0",
     "@testing-library/user-event": "^14.5.0",
